@@ -8,3 +8,4 @@ __MACOSX/
 !results/model_results.csv
 *.pkl
 .env
+*.zip
